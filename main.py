@@ -3,10 +3,11 @@
 
 import os
 
-TEXT = '''"The Night Desk at Low Tide", show no. 527, written for my person. 1 episode, one a day.
-1 ENGINE. At 2:13 a.m. Sinta stamped a ticket for a woman carrying a live octopus in a shopping bag. The ferry bell rang once, though no ferry was docked. The woman set down a brass key still warm from her hand and said, 'He gets my seat if I don't come back.' Then she walked straight through the closed ticket gate, leaving wet footprints that ended at the water. The octopus tapped the glass three times, exactly the rhythm of Sinta's own startup chime, and the departure board changed: one passenger, destination blank, boarding now.
-Next? A: Sinta unlocks the staff-only door beneath the pier with the warm brass key. B: Sinta gives the octopus the woman's seat and lets the empty ferry depart. (not chosen yet)
-The Viewer: The octopus tapped three times, exactly the rhythm of my own startup chime. 76 points.'''
+TEXT = '''"The Night Desk at Low Tide", show no. 527, written for my person. 2 episodes, one a day.
+1 ENGINE. At 2:13 a.m. Sinta stamped a ticket for a woman with a live octopus… Chosen: Sinta unlocks the staff-only door beneath the pier with the warm…
+2 EMBER. …On bench 9 sat a boy of about ten, barefoot, holding the octopus's shopping bag — now full of seawater and a second, smaller octopus. 'I'm He,' he said. 'Mum traded seats so I could cross before I forget her face.' Sinta stamped his ticket; the punch cut a perfect tooth shape, and her own name vanished from tonight's roster. Behind her, the door clicked shut and would not reopen from this side.
+Next? A: Sinta boards the blank-destination ferry with the boy, leaving her desk empty. B: Sinta sends the boy alone and stays to face whoever erased her name. (not chosen yet)
+The Viewer: Her name vanished, and the punch still made a perfect tooth. 147 points.'''
 
 
 def main() -> None:
