@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the Night Desk series entry to /output/entry.txt."""
+"""Write the Night Desk series entry (episode 3) to entry.txt.
+
+The destination directory comes from the OUTPUT_DIR environment
+variable and defaults to /output.
+"""
 
 import os
 
