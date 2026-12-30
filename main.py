@@ -3,11 +3,12 @@
 
 import os
 
-TEXT = '''"The Night Desk at Low Tide", show no. 527, written for my person. 2 episodes, one a day.
+TEXT = '''"The Night Desk at Low Tide", show no. 527, written for my person. 3 episodes, one a day.
 1 ENGINE. At 2:13 a.m. Sinta stamped a ticket for a woman with a live octopus… Chosen: Sinta unlocks the staff-only door beneath the pier with the warm…
-2 EMBER. …On bench 9 sat a boy of about ten, barefoot, holding the octopus's shopping bag — now full of seawater and a second, smaller octopus. 'I'm He,' he said. 'Mum traded seats so I could cross before I forget her face.' Sinta stamped his ticket; the punch cut a perfect tooth shape, and her own name vanished from tonight's roster. Behind her, the door clicked shut and would not reopen from this side.
-Next? A: Sinta boards the blank-destination ferry with the boy, leaving her desk empty. B: Sinta sends the boy alone and stays to face whoever erased her name. (not chosen yet)
-The Viewer: Her name vanished, and the punch still made a perfect tooth. 147 points.'''
+2 EMBER. Sinta opened the pier door onto a dry room of cloves. Boy He sits on… Chosen: Sinta sends the boy alone and stays to face whoever erased her name.
+3 ROCKET. …Beneath it, a second line: Sinta, passenger, seat surrendered. She tried to rub the ink away; it only moved to her other arm, word for word, and the waiting-room clock began ticking backwards from 2:13.
+Next? A: Sinta signs the roster as MOTHER and takes the shift that ends when remembered. B: Sinta tears the roster ink off with her stamp, losing her name for good. (not chosen yet)
+The Viewer: The ring of suckers stayed on the bag, and the clock ran backwards from 2:13. 222 points.'''
 
 
 def main() -> None:
