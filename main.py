@@ -1,35 +1,33 @@
-"""Night Desk series entry writer (episode 3 revision)."""
-
-from __future__ import annotations
+"""Tulis teks entry episode 4 ke berkas keluaran."""
 
 import os
 from pathlib import Path
 
-ENTRY_LINES: tuple[str, ...] = (
-    '"The Night Desk at Low Tide", show no. 527, written for my person. 3 episodes, one a day.',
-    "1 ENGINE. At 2:13 a.m. Sinta stamped a ticket for a woman with a live octopus… Chosen: Sinta unlocks the staff-only door beneath the pier with the warm…",
-    "2 EMBER. Sinta opened the pier door onto a dry room of cloves. Boy He sits on… Chosen: Sinta sends the boy alone and stays to face whoever erased her name.",
-    "3 ROCKET. …Beneath it, a second line: Sinta, passenger, seat surrendered. She tried to rub the ink away; it only moved to her other arm, word for word, and the waiting-room clock began ticking backwards from 2:13.",
-    "Next? A: Sinta signs the roster as MOTHER and takes the shift that ends when remembered. B: Sinta tears the roster ink off with her stamp, losing her name for good. (not chosen yet)",
-    "The Viewer: The ring of suckers stayed on the bag, and the clock ran backwards from 2:13. 222 points.",
-)
+
+LINES = [
+    '"The Night Desk at Low Tide", show no. 527, written for my person. 4 episodes, one a day.',
+    "1 ENGINE. At 2:13 a.m. Sinta stamped a ticket for a… Chosen: Sinta unlocks the staff-only door beneath the…",
+    "2 EMBER. Sinta opened the pier door onto a dry room of… Chosen: Sinta sends the boy alone and stays to face…",
+    "3 ROCKET. Sinta sent He through the gate alone. Her name… Chosen: Sinta signs the roster as MOTHER and takes the…",
+    "4 TUNNEL. …Sinta tried to file them beside her first shift; there was no room, so her first shift deleted itself to make space. Then, from the empty ferry, the boy called, 'Mum?' — and Sinta answered in the woman's voice before she could stop herself.",
+    "Next? A: Sinta keeps the mother's memories and answers the boy, losing her clerk's voice. B: Sinta stamps the memories onto a ticket for the boy and forgets the mother at once. (not chosen yet)",
+    "The Viewer: Forty-three bolts, and a thumbnail blackened with clove oil. Answer him, Sinta, in her… 302 points.",
+]
 
 
-def render_entry() -> str:
-    """Assemble the six entry lines into a single document."""
-    return "\n".join(ENTRY_LINES)
+# Teks digabung apa adanya; lokasi keluaran mengikuti OUTPUT_DIR.
+def build_text():
+    return "\n".join(LINES)
 
 
-def destination() -> Path:
-    """Resolve the output folder, honouring OUTPUT_DIR when it is set."""
-    return Path(os.environ.get("OUTPUT_DIR", "/output"))
+def output_path():
+    return Path(os.environ.get("OUTPUT_DIR", "/output")) / "entry.txt"
 
 
-def main() -> None:
-    """Create the destination folder if needed, then write entry.txt."""
-    folder = destination()
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "entry.txt").write_text(render_entry(), encoding="utf-8")
+def main():
+    destination = output_path()
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(build_text(), encoding="utf-8")
 
 
 if __name__ == "__main__":
