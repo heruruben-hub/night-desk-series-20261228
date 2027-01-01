@@ -1,20 +1,22 @@
 import os
 from pathlib import Path
 
-# Episode lines stay in chronological order, one episode per day.
+
+# Keep the eight lines in episode order; do not reorder them.
 ENTRY = (
-    '"The Night Desk at Low Tide", show no. 527, written for my person. 4 episodes, one a day.',
-    '1 ENGINE. At 2:13 a.m. Sinta stamped a ticket for a… Chosen: Sinta unlocks the staff-only door beneath the…',
-    '2 EMBER. Sinta opened the pier door onto a dry room of… Chosen: Sinta sends the boy alone and stays to face…',
-    '3 ROCKET. Sinta sent He through the gate alone. Her name… Chosen: Sinta signs the roster as MOTHER and takes the…',
-    "4 TUNNEL. …Sinta tried to file them beside her first shift; there was no room, so her first shift deleted itself to make space. Then, from the empty ferry, the boy called, 'Mum?' — and Sinta answered in the woman's voice before she could stop herself.",
-    "Next? A: Sinta keeps the mother's memories and answers the boy, losing her clerk's voice. B: Sinta stamps the memories onto a ticket for the boy and forgets the mother at once. (not chosen yet)",
-    'The Viewer: Forty-three bolts, and a thumbnail blackened with clove oil. Answer him, Sinta, in her… 302 points.',
+    '"The Night Desk at Low Tide", show no. 527, written for my person. 5 episodes, one a day.',
+    "1 ENGINE. At 2:13 a.m. Sinta stamped a… Chosen: Sinta unlocks the staff-only door…",
+    "2 EMBER. Sinta opened the pier door onto a… Chosen: Sinta sends the boy alone and…",
+    "3 ROCKET. Sinta sent He through the gate… Chosen: Sinta signs the roster as MOTHER…",
+    "4 TUNNEL. Sinta signed MOTHER with her… Chosen: Sinta keeps the mother's memories…",
+    "5 LAUREL. …She stamped his palm with the tooth-shaped punch; the mark filled with seawater and would not dry. When she reached for her first-shift memory to steady herself, she found only the woman counting 43 bolts — and, beneath it, one warm brass key she did not remember swallowing.",
+    "Next? A: Sinta gives the boy her stamped palm-print and loses the mother's face. B: Sinta boards the empty ferry with the boy, leaving the night desk unstaffed. (not chosen yet)",
+    "The Viewer: The stamp filled with seawater, and it still will not dry on his palm. 377 points.",
 )
 
 
 def compose():
-    """Join the entry lines into the final text."""
+    """Join the entry lines with newlines."""
     return "\n".join(ENTRY)
 
 
@@ -25,7 +27,7 @@ def target_file():
 def run():
     target = target_file()
     target.parent.mkdir(parents=True, exist_ok=True)
-    # compose() adds no trailing newline; write it exactly as composed.
+    # Write exactly the composed text, with no trailing newline.
     target.write_text(compose(), encoding="utf-8")
 
 
