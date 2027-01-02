@@ -1,22 +1,22 @@
 import os
 from pathlib import Path
 
-
-# Keep the eight lines in episode order; do not reorder them.
+# Urutan episode kronologis 1-6, lalu pilihan berikutnya dan catatan The Viewer.
 ENTRY = (
-    '"The Night Desk at Low Tide", show no. 527, written for my person. 5 episodes, one a day.',
-    "1 ENGINE. At 2:13 a.m. Sinta stamped a… Chosen: Sinta unlocks the staff-only door…",
-    "2 EMBER. Sinta opened the pier door onto a… Chosen: Sinta sends the boy alone and…",
-    "3 ROCKET. Sinta sent He through the gate… Chosen: Sinta signs the roster as MOTHER…",
-    "4 TUNNEL. Sinta signed MOTHER with her… Chosen: Sinta keeps the mother's memories…",
-    "5 LAUREL. …She stamped his palm with the tooth-shaped punch; the mark filled with seawater and would not dry. When she reached for her first-shift memory to steady herself, she found only the woman counting 43 bolts — and, beneath it, one warm brass key she did not remember swallowing.",
-    "Next? A: Sinta gives the boy her stamped palm-print and loses the mother's face. B: Sinta boards the empty ferry with the boy, leaving the night desk unstaffed. (not chosen yet)",
-    "The Viewer: The stamp filled with seawater, and it still will not dry on his palm. 377 points.",
+    "\"The Night Desk at Low Tide\", show no. 527, written for my person. 6 episodes, one a day.",
+    "1 ENGINE. At 2:13 a.m. Sinta stamped a… Chosen: Sinta unlocks the staff-only…",
+    "2 EMBER. Sinta opened the pier door… Chosen: Sinta sends the boy alone…",
+    "3 ROCKET. Sinta sent He through the… Chosen: Sinta signs the roster as…",
+    "4 TUNNEL. Sinta signed MOTHER with her… Chosen: Sinta keeps the mother's…",
+    "5 LAUREL. Sinta answered 'I'm here' in… Chosen: Sinta boards the empty ferry…",
+    "6 LADDER. …Below deck something knocked three times, exactly as she had once knocked to be let into her first shift. Then the pier lights went out, and her clerk's name slid off the roster behind her.",
+    "Next? A: Sinta unlocks the engine room, but the mother's voice leaves her forever. B: Sinta throws the brass key overboard and strands them between two tides. (not chosen yet)",
+    "The Viewer: Seventeen soaked tickets, each stamped tomorrow, and the key was engraved for an engine. 450 points.",
 )
 
 
 def compose():
-    """Join the entry lines with newlines."""
+    """Gabungkan baris-baris ENTRY dengan newline."""
     return "\n".join(ENTRY)
 
 
@@ -25,9 +25,9 @@ def target_file():
 
 
 def run():
+    # Tulis teks apa adanya, tanpa newline penutup.
     target = target_file()
     target.parent.mkdir(parents=True, exist_ok=True)
-    # Write exactly the composed text, with no trailing newline.
     target.write_text(compose(), encoding="utf-8")
 
 
